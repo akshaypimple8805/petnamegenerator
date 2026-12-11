@@ -265,6 +265,11 @@ svg {
     font-size: 0.82rem;
     padding: 0.35rem 0.4rem;
   }
+
+  .content-card h1 {
+    font-size: 1.24rem;
+    line-height: 1.24;
+  }
 }
 
 /* Main Container & Hero */
@@ -285,6 +290,13 @@ svg {
   letter-spacing: -0.025em;
   color: var(--ink);
   overflow-wrap: break-word;
+}
+
+.content-card h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.24rem, 3vw, 2.05rem);
+  line-height: 1.22;
+  color: var(--ink);
 }
 
 .hero-sub {
