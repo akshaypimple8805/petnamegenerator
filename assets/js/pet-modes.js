@@ -529,14 +529,7 @@
     if (elResults) eng.bindCardActions(elResults);
     if (elBlendGrid) eng.bindCardActions(elBlendGrid);
 
-    function evaluateName(rawName) {
-      if (!elResults) return;
-      var name = String(rawName || "").trim();
-      if (!name) {
-        elResults.innerHTML = '<p class="pet-meaning">Type any pet name above to inspect syllables, vowel resonance, and training command safety.</p>';
-        return;
-      }
-
+    function buildEvalCardHtml(name) {
       var syl = eng.countSyllables(name);
       var ending = eng.getEndingType(name);
       var clarity = eng.getVowelClarity(name);
@@ -561,8 +554,8 @@
         : "Phonetic overlap with command: " + safety.conflicts.join(", ");
       var saved = eng.hasSaved(name);
 
-      elResults.innerHTML =
-        '<div class="eval-panel">' +
+      return (
+        '<div class="eval-panel" style="margin-bottom:0.85rem;">' +
         '<div class="eval-summary">' +
         '<div>' +
         '<h3 class="pet-name">' + eng.escapeHtml(name) + "</h3>" +
@@ -582,7 +575,22 @@
         (saved ? "&#9829; " : "&#9825; ") + eng.escapeHtml(saved ? txt("saved", "Saved") : txt("save", "Save")) +
         "</button>" +
         "</div>" +
-        "</div>";
+        "</div>"
+      );
+    }
+
+    function evaluateName(rawName) {
+      if (!elResults) return;
+      var parts = String(rawName || "").split(/[,;\n]+/).map(function (s) { return s.trim(); }).filter(Boolean);
+      if (!parts.length) {
+        elResults.innerHTML = '<p class="pet-meaning">Type any pet name above to inspect syllables, vowel resonance, and training command safety.</p>';
+        return;
+      }
+      var unique = [];
+      for (var i = 0; i < parts.length && unique.length < 6; i++) {
+        if (unique.indexOf(parts[i]) === -1) unique.push(parts[i]);
+      }
+      elResults.innerHTML = unique.map(buildEvalCardHtml).join("");
       eng.syncShortlistUI();
     }
 

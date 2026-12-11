@@ -280,10 +280,11 @@ svg {
 
 .hero h1 {
   margin: 0 0 0.6rem;
-  font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+  font-size: clamp(1.38rem, 3.2vw, 2.35rem);
   line-height: 1.18;
   letter-spacing: -0.025em;
   color: var(--ink);
+  overflow-wrap: break-word;
 }
 
 .hero-sub {
@@ -365,6 +366,13 @@ svg {
   color: var(--muted);
   text-transform: uppercase;
   letter-spacing: 0.03em;
+}
+
+.filter-field select {
+  height: 44px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .filter-field select,
