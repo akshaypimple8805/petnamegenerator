@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PetNameGenerator icon">
+  <rect width="64" height="64" rx="16" fill="#0F5E4D"/>
+  <circle cx="19" cy="23" r="5.2" fill="#FAF8F4"/>
+  <circle cx="32" cy="17" r="5.2" fill="#FAF8F4"/>
+  <circle cx="45" cy="23" r="5.2" fill="#FAF8F4"/>
+  <circle cx="14" cy="35" r="4.5" fill="#FAF8F4"/>
+  <circle cx="50" cy="35" r="4.5" fill="#FAF8F4"/>
+  <path d="M32 28c-8.5 0-14 6.2-14 13.3 0 5.4 4.2 9.2 9.4 9.2 2.1 0 3.4-.6 4.6-.6s2.5.6 4.6.6c5.2 0 9.4-3.8 9.4-9.2C46 34.2 40.5 28 32 28z" fill="#FAF8F4"/>
+  <path d="M32 45.2c-2.8-2.2-5.4-4.3-5.4-6.9 0-1.9 1.5-3.3 3.3-3.3 1 0 1.7.5 2.1 1.2.4-.7 1.1-1.2 2.1-1.2 1.8 0 3.3 1.4 3.3 3.3 0 2.6-2.6 4.7-5.4 6.9z" fill="#D95D39"/>
+</svg>

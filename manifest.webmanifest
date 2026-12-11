@@ -1,0 +1,17 @@
+{
+  "name": "PetNameGenerator",
+  "short_name": "PetNames",
+  "description": "Instant cute, unique, and meaningful pet names with command-collision safety checks and favorite shortlist.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#0F5E4D",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# PetNameGenerator
+
+> Instant cute, unique, and meaningful pet name generator with command-collision safety checks, syllable scoring, coat-color filters, and bonded pair matching. 100% client-side, zero tracking, zero quiz gates.
+
+## Core Tools
+- Main Multi-Pet Generator (72 Languages): https://petnamegenerator.maharashtraboardsolutions.net/
+- Dog Name Generator (Size, Coat, AKC Show Name Combiner): https://petnamegenerator.maharashtraboardsolutions.net/dog-name-generator/
+- Cat Name Generator (Coat Pattern, Japanese, Vowel Clarity Score): https://petnamegenerator.maharashtraboardsolutions.net/cat-name-generator/
+- Rabbit Name Generator (Ear Type, Coat Color, Bonded Duo Mode): https://petnamegenerator.maharashtraboardsolutions.net/rabbit-name-generator/
+- Bird Name Generator (Parrot, Budgie, Cockatiel & Avian Pun Mode): https://petnamegenerator.maharashtraboardsolutions.net/bird-name-generator/
+- Bonded Pet Pair Names (Duo & Littermate Combiner): https://petnamegenerator.maharashtraboardsolutions.net/pet-pair-names/
+- Pet Name Evaluator & 2-Name Blender: https://petnamegenerator.maharashtraboardsolutions.net/pet-name-evaluator/
+- All Pet Naming Tools Directory: https://petnamegenerator.maharashtraboardsolutions.net/tools/
+
+## Methodology & Privacy
+- Client-side JavaScript engine (`pet-data.js`, `pet-engine.js`, `pet-modes.js`) runs entirely in the browser with no server uploads or account signups.
+- Shortlist persistence uses browser `localStorage` (`pet_shortlist_v1`) and optional shareable `?saved=` URL parameters.
+- Command-safety analyzer checks candidate names against common obedience cues (`sit`, `stay`, `no`, `down`, `heel`, `come`, `paw`, `fetch`) for phonetic rhyme, onset, and vowel overlap.
+- Syllable and vowel-clarity scoring highlights 1 to 2 syllable recall cadence and high-frequency vowel endings (`-ee`, `-i`, `-y`, `-o`).
