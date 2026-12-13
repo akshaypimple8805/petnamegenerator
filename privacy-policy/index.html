@@ -39,16 +39,27 @@
     </div>
   </header>
   <main class="container">
-    <article class="content-card">
-      <h1>Privacy Policy</h1>
-      <p><strong>Last updated:</strong> December 11, 2026</p>
-      <h2>1. Client-Side Processing &amp; Local Storage</h2>
-      <p>All pet name filtering, command-collision checks, and two-name blends run 100% locally inside your web browser. PetNameGenerator does not require user accounts and does not store your name searches on any server. Saved shortlists (<code>pet_shortlist_v1</code>) and Day/Night display preferences (<code>pet_theme_v1</code>) remain inside your browser's local storage unless you explicitly copy a shareable URL.</p>
-      <h2>2. Third-Party Advertising (Google AdSense &amp; Cookies)</h2>
-      <p>Where advertising is active, Google and third-party vendors may use cookies (including the DoubleClick cookie) or web beacons to serve ads based on prior visits to PetNameGenerator or other websites. You may opt out of personalized advertising anytime via <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>. Learn more about how Google processes partner site data at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p>
-      <h2>3. GDPR (EEA/UK), CCPA/CPRA &amp; COPPA Compliance</h2>
-      <p>Visitors in the European Economic Area (EEA), United Kingdom, and California (CCPA/CPRA) retain full rights to manage or withdraw cookie consent, disable non-essential cookies via browser controls, or request deletion of direct support emails sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>. PetNameGenerator does not sell personal information and complies with COPPA by not knowingly collecting personal data from children under 13.</p>
-    </article>
+<style>
+.pet-leg{padding-block:8px 18px}
+.pet-badge{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--primary-soft,#fff1f2);color:var(--primary,#e11d48);font-size:.73rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;margin-bottom:8px}
+.pet-trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:16px 0 20px}
+.pet-card{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#e2e8f0);background:var(--card,#fff)}
+.pet-2col{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:16px;margin:14px 0}
+.pet-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.pet-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.pet-field input,.pet-field select,.pet-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);color:var(--ink,#0f172a);font:inherit}
+@media(max-width:800px){.pet-trio,.pet-2col{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="content-card pet-leg">
+  <span class="pet-badge">Browser-Local Shortlists</span>
+  <h1>Privacy Policy</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <div class="pet-trio">
+    <div class="pet-card"><h3>100% Local Favorites</h3><p>Generated pet names and saved shortlists stay inside local browser memory or storage. We run zero account tracking databases.</p></div>
+    <div class="pet-card"><h3>Google AdSense Cookies</h3><p>Google and third-party ad partners use cookies based on site visits. Read <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a> or adjust <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</p></div>
+    <div class="pet-card"><h3>GDPR, CCPA &amp; COPPA</h3><p>Zero personal data sold (CCPA). EEA/UK users manage cookie consent locally and can erase support emails sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> (GDPR). Built for general audiences, not collecting data from children under 13 (COPPA).</p></div>
+  </div>
+</article>
   </main>
   <footer class="site-footer">
     <div class="footer-inner">
