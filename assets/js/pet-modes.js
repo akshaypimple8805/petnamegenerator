@@ -683,12 +683,12 @@
 
       var subject = encodeURIComponent("[PetNameGenerator] " + topic + " from " + name);
       var body = encodeURIComponent("Name: " + name + "\nReply Email: " + email + "\nTopic: " + topic + "\n\n" + message);
-      var mailtoHref = "mailto:marathijosh143@gmail.com?subject=" + subject + "&body=" + body;
+      var mailtoHref = "mailto:kpimple234+pet@gmail.com?subject=" + subject + "&body=" + body;
 
       statusEl.className = "form-status ok";
       statusEl.innerHTML =
         "Verified locally! Click to send directly in your mail app: " +
-        '<a href="' + eng.escapeHtml(mailtoHref) + '">marathijosh143@gmail.com</a>' +
+        '<a href="' + eng.escapeHtml(mailtoHref) + '">kpimple234+pet@gmail.com</a>' +
         " (typical reply window: 24 to 48 hours).";
       statusEl.toggleAttribute("hidden", false);
     });
